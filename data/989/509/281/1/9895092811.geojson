@@ -9,7 +9,20 @@
     "geom:bbox":"105.33651,34.20488,105.33651,34.20488",
     "geom:latitude":34.20488,
     "geom:longitude":105.33651,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"6212",
+    "gn:asciiname":"Changdao",
+    "gn:country_code":"CN",
+    "gn:dem":1477,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12358707,
+    "gn:latitude":34.20488,
+    "gn:longitude":105.33651,
+    "gn:modification_date":"2021-10-28",
+    "gn:name":"Changdao",
     "gn:population":23940,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890516335 (Longnan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12358707: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12358707"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092811,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Changdao",
     "wof:parent_id":890516335,
     "wof:placetype":"locality",

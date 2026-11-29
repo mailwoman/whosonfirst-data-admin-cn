@@ -9,7 +9,20 @@
     "geom:bbox":"100.21244,25.42543,100.21244,25.42543",
     "geom:latitude":25.42543,
     "geom:longitude":100.21244,
+    "gn:admin1_code":"29",
+    "gn:admin2_code":"5329",
+    "gn:asciiname":"Yongjian",
+    "gn:country_code":"CN",
+    "gn:dem":1764,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12358567,
+    "gn:latitude":25.42543,
+    "gn:longitude":100.21244,
+    "gn:modification_date":"2021-10-19",
+    "gn:name":"Yongjian",
     "gn:population":53970,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108732403 (Dali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12358567: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12358567"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092800,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Yongjian",
     "wof:parent_id":1108732403,
     "wof:placetype":"locality",

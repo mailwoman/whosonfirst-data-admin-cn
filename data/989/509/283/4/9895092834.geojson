@@ -9,7 +9,20 @@
     "geom:bbox":"81.86063,43.75598,81.86063,43.75598",
     "geom:latitude":43.75598,
     "geom:longitude":81.86063,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"6540",
+    "gn:asciiname":"Weiwu'eryuqiwen",
+    "gn:country_code":"CN",
+    "gn:dem":769,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12450712,
+    "gn:latitude":43.75598,
+    "gn:longitude":81.86063,
+    "gn:modification_date":"2022-03-15",
+    "gn:name":"Weiwu'eryuqiwen",
     "gn:population":18669,
+    "gn:timezone":"Asia/Urumqi",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108732355 (Yili), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450712: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450712"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092834,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Weiwu'eryuqiwen",
     "wof:parent_id":1108732355,
     "wof:placetype":"locality",

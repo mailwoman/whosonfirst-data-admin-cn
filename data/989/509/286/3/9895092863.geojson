@@ -9,7 +9,20 @@
     "geom:bbox":"113.90969,22.52383,113.90969,22.52383",
     "geom:latitude":22.52383,
     "geom:longitude":113.90969,
+    "gn:admin1_code":"30",
+    "gn:admin2_code":"4403",
+    "gn:asciiname":"Wushipai",
+    "gn:country_code":"CN",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":13308755,
+    "gn:latitude":22.52383,
+    "gn:longitude":113.90969,
+    "gn:modification_date":"2025-05-09",
+    "gn:name":"Wushipai",
     "gn:population":18400,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890514737 (Shenzhen), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13308755: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13308755"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092863,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Wushipai",
     "wof:parent_id":890514737,
     "wof:placetype":"locality",

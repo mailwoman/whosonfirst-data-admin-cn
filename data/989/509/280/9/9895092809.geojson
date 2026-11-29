@@ -9,7 +9,20 @@
     "geom:bbox":"109.09702,35.11524,109.09702,35.11524",
     "geom:latitude":35.11524,
     "geom:longitude":109.09702,
+    "gn:admin1_code":"26",
+    "gn:admin2_code":"6102",
+    "gn:asciiname":"Yintai",
+    "gn:country_code":"CN",
+    "gn:dem":856,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":12358616,
+    "gn:latitude":35.11524,
+    "gn:longitude":109.09702,
+    "gn:modification_date":"2021-10-20",
+    "gn:name":"Yintai",
     "gn:population":217509,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108732515 (Tongchuan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12358616: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12358616"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092809,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Yintai",
     "wof:parent_id":1108732515,
     "wof:placetype":"locality",
