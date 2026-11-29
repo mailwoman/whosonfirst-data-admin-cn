@@ -9,7 +9,20 @@
     "geom:bbox":"116.62453,34.53847,116.62453,34.53847",
     "geom:latitude":34.53847,
     "geom:longitude":116.62453,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3203",
+    "gn:asciiname":"Dashahe",
+    "gn:country_code":"CN",
+    "gn:dem":46,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12279163,
+    "gn:latitude":34.53847,
+    "gn:longitude":116.62453,
+    "gn:modification_date":"2021-09-20",
+    "gn:name":"Dashahe",
     "gn:population":51916,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890516333 (Xuzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12279163: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12279163"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092762,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Dashahe",
     "wof:parent_id":890516333,
     "wof:placetype":"locality",

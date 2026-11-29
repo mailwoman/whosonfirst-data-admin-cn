@@ -9,7 +9,20 @@
     "geom:bbox":"101.36325,26.57927,101.36325,26.57927",
     "geom:latitude":26.57927,
     "geom:longitude":101.36325,
+    "gn:admin1_code":"29",
+    "gn:admin2_code":"5307",
+    "gn:asciiname":"Shilongba",
+    "gn:country_code":"CN",
+    "gn:dem":1108,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12358574,
+    "gn:latitude":26.57927,
+    "gn:longitude":101.36325,
+    "gn:modification_date":"2021-10-19",
+    "gn:name":"Shilongba",
     "gn:population":20074,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890514701 (Lijiang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12358574: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12358574"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092806,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Shilongba",
     "wof:parent_id":890514701,
     "wof:placetype":"locality",

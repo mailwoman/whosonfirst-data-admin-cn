@@ -9,7 +9,20 @@
     "geom:bbox":"118.60554,36.64709,118.60554,36.64709",
     "geom:latitude":36.64709,
     "geom:longitude":118.60554,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"3707",
+    "gn:asciiname":"Huanglou",
+    "gn:country_code":"CN",
+    "gn:dem":56,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12324301,
+    "gn:latitude":36.64709,
+    "gn:longitude":118.60554,
+    "gn:modification_date":"2021-09-26",
+    "gn:name":"Huanglou",
     "gn:population":80055,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890514755 (Weifang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12324301: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12324301"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092773,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Huanglou",
     "wof:parent_id":890514755,
     "wof:placetype":"locality",

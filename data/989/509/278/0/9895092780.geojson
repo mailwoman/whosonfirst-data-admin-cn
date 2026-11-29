@@ -9,7 +9,20 @@
     "geom:bbox":"118.73866,36.75724,118.73866,36.75724",
     "geom:latitude":36.75724,
     "geom:longitude":118.73866,
+    "gn:admin1_code":"25",
+    "gn:admin2_code":"3707",
+    "gn:asciiname":"Jitai",
+    "gn:country_code":"CN",
+    "gn:dem":57,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12324507,
+    "gn:latitude":36.75724,
+    "gn:longitude":118.73866,
+    "gn:modification_date":"2021-10-05",
+    "gn:name":"Jitai",
     "gn:population":52144,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890514755 (Weifang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12324507: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12324507"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092780,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Jitai",
     "wof:parent_id":890514755,
     "wof:placetype":"locality",

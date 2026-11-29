@@ -9,7 +9,19 @@
     "geom:bbox":"117.33296,34.55287,117.33296,34.55287",
     "geom:latitude":34.55287,
     "geom:longitude":117.33296,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Liguo",
+    "gn:country_code":"CN",
+    "gn:dem":40,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12277994,
+    "gn:latitude":34.55287,
+    "gn:longitude":117.33296,
+    "gn:modification_date":"2021-09-08",
+    "gn:name":"Liguo",
     "gn:population":54960,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890516333 (Xuzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12277994: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12277994"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +75,7 @@
         }
     ],
     "wof:id":9895092760,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Liguo",
     "wof:parent_id":890516333,
     "wof:placetype":"locality",

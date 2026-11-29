@@ -9,7 +9,20 @@
     "geom:bbox":"106.13488,35.02337,106.13488,35.02337",
     "geom:latitude":35.02337,
     "geom:longitude":106.13488,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"6205",
+    "gn:asciiname":"Muhe",
+    "gn:country_code":"CN",
+    "gn:dem":1683,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12359301,
+    "gn:latitude":35.02337,
+    "gn:longitude":106.13488,
+    "gn:modification_date":"2021-11-11",
+    "gn:name":"Muhe",
     "gn:population":16592,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890516551 (Tianshui), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12359301: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12359301"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092815,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Muhe",
     "wof:parent_id":890516551,
     "wof:placetype":"locality",

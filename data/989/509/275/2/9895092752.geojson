@@ -9,7 +9,20 @@
     "geom:bbox":"109.47502,21.70656,109.47502,21.70656",
     "geom:latitude":21.70656,
     "geom:longitude":109.47502,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"4505",
+    "gn:asciiname":"Zhakou",
+    "gn:country_code":"CN",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12252444,
+    "gn:latitude":21.70656,
+    "gn:longitude":109.47502,
+    "gn:modification_date":"2021-10-13",
+    "gn:name":"Zhakou",
     "gn:population":31173,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890516487 (Beihai), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12252444: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12252444"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092752,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Zhakou",
     "wof:parent_id":890516487,
     "wof:placetype":"locality",

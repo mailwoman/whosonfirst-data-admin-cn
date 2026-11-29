@@ -9,7 +9,20 @@
     "geom:bbox":"116.92249,34.49621,116.92249,34.49621",
     "geom:latitude":34.49621,
     "geom:longitude":116.92249,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3203",
+    "gn:asciiname":"Jing'an",
+    "gn:country_code":"CN",
+    "gn:dem":45,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA4",
+    "gn:geonameid":12324233,
+    "gn:latitude":34.49621,
+    "gn:longitude":116.92249,
+    "gn:modification_date":"2021-09-21",
+    "gn:name":"Jing'an",
     "gn:population":57825,
+    "gn:timezone":"Asia/Shanghai",
     "iso:country":"CN",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890516333 (Xuzhou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12324233: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12324233"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895092763,
-    "wof:lastmodified":1795747149,
+    "wof:lastmodified":1795932442,
     "wof:name":"Jing'an",
     "wof:parent_id":890516333,
     "wof:placetype":"locality",
