@@ -14,6 +14,13 @@
     "lbl:bbox":"103.360575,23.349992,103.400575,23.389992",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13512502: \"Mengzi\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13512502"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -73,6 +80,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":13512502,
         "gp:id":2160713,
         "qs_pg:id":1310893
     },
@@ -90,7 +98,7 @@
         }
     ],
     "wof:id":890513371,
-    "wof:lastmodified":1636504318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mengzi",
     "wof:parent_id":1108794063,
     "wof:placetype":"locality",

@@ -28,6 +28,13 @@
     "lbl:longitude":113.388011,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6986104: \"Zhongshan\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6986104"
+        }
+    ],
     "mps:latitude":22.522484,
     "mps:longitude":113.388011,
     "mz:hierarchy_label":1,
@@ -300,7 +307,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"06b61338-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":1915223,
+        "gn:id":6986104,
         "gp:id":12687682,
         "qs_pg:id":1031892,
         "wd:id":"Q59223",
@@ -330,7 +337,7 @@
     "wof:lang":[
         "chi"
     ],
-    "wof:lastmodified":1706239396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhongshan",
     "wof:parent_id":890516323,
     "wof:placetype":"locality",

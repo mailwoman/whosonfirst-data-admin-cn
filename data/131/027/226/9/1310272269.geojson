@@ -26,6 +26,13 @@
     "lbl:bbox":"119.45236,37.02337,119.49236,37.06337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12324286: \"Xiaying\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12324286"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +59,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1789733
+        "gn:id":12324286
     },
     "wof:country":"CN",
     "wof:geomhash":"83b99cb0245c5f0dc54ac365d8cbf494",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1310272269,
-    "wof:lastmodified":1566689722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xixiayingcun",
     "wof:parent_id":890514755,
     "wof:placetype":"locality",

@@ -26,6 +26,13 @@
     "lbl:bbox":"91.23742,29.87937,91.27742,29.91937",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 13527051: \"Lh\u00fcnzhub\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/13527051"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +59,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6547236
+        "gn:id":13527051
     },
     "wof:country":"CN",
     "wof:geomhash":"7938aefc9c261cd7d53fd25eed391192",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226213297,
-    "wof:lastmodified":1566701313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gandaingqonkor",
     "wof:parent_id":890515877,
     "wof:placetype":"locality",

@@ -27,6 +27,13 @@
     "lbl:bbox":"107.33917,22.39167,107.37917,22.43167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12159964: \"Chongzuo\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12159964"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -143,7 +150,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1793642,
+        "gn:id":12159964,
         "wk:page":"Chongzuo"
     },
     "wof:country":"CN",
@@ -159,7 +166,7 @@
         }
     ],
     "wof:id":1243426551,
-    "wof:lastmodified":1636504449,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taiping",
     "wof:parent_id":890513103,
     "wof:placetype":"locality",

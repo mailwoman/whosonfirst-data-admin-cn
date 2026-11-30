@@ -15,6 +15,13 @@
     "lbl:longitude":119.170028,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 10859300: \"Lianyungang\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/10859300"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -300,6 +307,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":10859300,
         "wd:id":"Q57756"
     },
     "wof:country":"CN",
@@ -316,7 +324,7 @@
         }
     ],
     "wof:id":1141907701,
-    "wof:lastmodified":1636504638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lianyungang",
     "wof:parent_id":890514777,
     "wof:placetype":"locality",

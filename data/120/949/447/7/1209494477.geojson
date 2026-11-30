@@ -27,6 +27,13 @@
     "lbl:bbox":"79.58722,37.1675,79.62722,37.2075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12450873: \"Zhawa\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12450873"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +55,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1279508
+        "gn:id":12450873
     },
     "wof:country":"CN",
     "wof:geomhash":"644b1886cde1198f8da1341d6bdc61e4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209494477,
-    "wof:lastmodified":1566681148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zawa",
     "wof:parent_id":85632695,
     "wof:placetype":"locality",

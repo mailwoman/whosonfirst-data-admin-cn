@@ -26,6 +26,13 @@
     "lbl:bbox":"116.42128,34.63928,116.46128,34.67928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 12279164: \"Wanggou\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12279164"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +54,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1792084
+        "gn:id":12279164
     },
     "wof:country":"CN",
     "wof:geomhash":"b63c458d9f850956b55c72ac91f88f7d",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326730273,
-    "wof:lastmodified":1566648348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wanggoucun",
     "wof:parent_id":890516333,
     "wof:placetype":"locality",
